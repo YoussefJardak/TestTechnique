@@ -65,9 +65,13 @@ Docker Compose
 🚀 Running the Application
 Option 1: Run with Docker (Recommended)
 
-Build and start the application and database:
+Build the application and database:
 
-docker compose up --build
+docker build -t spring-boot-docker-compose-mysql .docker build -t spring-boot-docker-compose-mysql .
+
+Start the application and database:
+
+docker compose up -d
 
 
 This will start:
